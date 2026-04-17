@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Developer Community</title>
+    <link rel="stylesheet" href="Sindarov.css">
+</head>
+<body>
+    <div class="form-container">
+        <h2>Join the Developer Community</h2>
+        
+        <div id="successMessage" class="success-text"></div>
+
+        <form id="signupForm" onsubmit="return validateForm()">
+            
+            <fieldset>
+                <legend>Basic Information</legend>
+                
+                <div class="form-group">
+                    <label for="fullName">Full Name:</label>
+                    <input type="text" id="fullName" onblur="clearError('nameError')">
+                    <span id="nameError" class="error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="birthdate">Birthdate:</label>
+                    <input type="date" id="birthdate" onchange="clearError('birthdateError')">
+                    <span id="birthdateError" class="error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label>Sex:</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="sex" value="Male" onclick="clearError('sexError')"> Male</label>
+                        <label><input type="radio" name="sex" value="Female" onclick="clearError('sexError')"> Female</label>
+                        <label><input type="radio" name="sex" value="Other" onclick="clearError('sexError')"> Other</label>
+                    </div>
+                    <span id="sexError" class="error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" onblur="clearError('emailError')">
+                    <span id="emailError" class="error"></span>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Account Details</legend>
+                
+                <div class="form-group">
+                    <label for="username">Username:</label>
+                    <input type="text" id="username" onblur="clearError('usernameError')">
+                    <span id="usernameError" class="error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" onblur="clearError('passwordError')">
+                    <span id="passwordError" class="error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirmPassword">Confirm Password:</label>
+                    <input type="password" id="confirmPassword" onblur="clearError('confirmError')">
+                    <span id="confirmError" class="error"></span>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Developer Profile</legend>
+                
+                <div class="form-group">
+                    <label for="framework">Preferred Frontend Framework:</label>
+                    <select id="framework" onchange="clearError('frameworkError')">
+                        <option value="">-- choose --</option>
+                        <option value="react">React</option>
+                        <option value="vue">Vue.js</option>
+                        <option value="angular">Angular</option>
+                        <option value="none">Vanilla JS</option>
+                    </select>
+                    <span id="frameworkError" class="error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label>Languages Known:</label>
+                    <div class="checkbox-group">
+                        <label><input type="checkbox" name="languages" value="html" onclick="clearError('languagesError')"> HTML</label>
+                        <label><input type="checkbox" name="languages" value="css" onclick="clearError('languagesError')"> CSS</label>
+                        <label><input type="checkbox" name="languages" value="js" onclick="clearError('languagesError')"> JavaScript</label>
+                    </div>
+                    <span id="languagesError" class="error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="experience">Years of Experience:</label>
+                    <input type="number" id="experience" min="0" onchange="clearError('experienceError')">
+                    <span id="experienceError" class="error"></span>
+                </div>
+            </fieldset>
+
+            <button type="submit">Join the Dev Team! 🚀</button>
+            
+            <div class="home-link">
+                <a href="index.html">← Return to Homepage</a>
+            </div>
+        </form>
+    </div>
+    
+    <script src="Carlsen.js"></script>
+</body>
+</html>
